@@ -1,0 +1,8 @@
+About Me
+
+Name: Harshada
+Role: GitHub Specialist Trainee
+
+I am learning Git and GitHub.
+My goal is to understand repository management,
+branching, commits and collaboration.
